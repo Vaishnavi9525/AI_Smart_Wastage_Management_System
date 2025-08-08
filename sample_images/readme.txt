@@ -1,0 +1,1 @@
+Place your waste images here for classification.
